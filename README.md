@@ -1,16 +1,30 @@
-## Hi there 👋
+╔══════════════════════════════════════╗
+       PIMENTEL
+       BACK-END DEVELOPER
+╚══════════════════════════════════════╝
 
-<!--
-**1xPimentelx1/1xPimentelx1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+             Hello World 👋
 
-Here are some ideas to get you started:
+    Desenvolvedor Back-end | Brazil
+       ADS • Python • PHP • MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+────────────────────────────────────────
+
+              ABOUT ME
+              TECH STACK
+
+    🐍 Python    🐘 PHP     🗄 MySQL
+    HTML         CSS        JavaScript
+
+────────────────────────────────────────
+
+             GITHUB STATS
+
+       [ Commits ] [ Languages ]
+
+────────────────────────────────────────
+
+          FEATURED PROJECTS
+
+    BlueStay        ImpulsoWeb
+    Campo Minado    Site Advocacia
