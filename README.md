@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👾 Filipe Pimentel
+# 👾 Pimentel
 
 ### Back-end Developer • ADS Student • Brazil 🇧🇷
 
@@ -13,9 +13,9 @@
 ## 👨‍💻 About Me
 
 ```python
-class Filipe:
+class Pimentel:
     def __init__(self):
-        self.name = "Filipe Pimentel"
+        self.name = "Pimentel"
         self.role = "Back-end Developer"
         self.location = "Brazil"
         self.education = "Analysis and Systems Development"
